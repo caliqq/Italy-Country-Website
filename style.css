@@ -1,3 +1,30 @@
-.image{
-    width: 5000px;
+.container{
+    display:flex;
+}
+
+.image img{
+    width: 1500px;
+    align-items: center;
+}
+nav a{
+    flex: 1;    
+}
+a{
+    text-decoration: none;
+}
+nav a:hover{
+border-bottom: solid black;
+}
+
+#links{
+    text-align: center;
+}
+body{
+    background-color:darkolivegreen;
+}
+.container{
+    color: white;
+}
+h1{
+ font-size: 100px;
 }
