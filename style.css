@@ -29,5 +29,20 @@ h1{
  font-size: 100px;
 }
 #banner{
-    background-color: white;
+    color: white;
+    flex: 1;
+}
+#flag img {
+    width: 250px;
+    align-items: flex-end;
+}
+#paragraph{
+    color:floralwhite;
+}
+#foodinfo img{
+    width: 350px;
+}
+
+#foodinfo{
+    background-color: lightgreen;
 }
