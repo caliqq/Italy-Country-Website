@@ -9,7 +9,7 @@
 
 nav a{
     flex: 1; 
-    color: white;
+    color: rgb(247, 193, 142);
     font-size: 30pt;   
 }
 a{
@@ -20,7 +20,7 @@ border-bottom: solid black;
 }
 
 #links{
-    color: white;
+    color: rgb(238, 157, 64);
     text-align: center;
 }
 body{
@@ -42,9 +42,12 @@ h1{
 }
 #paragraph{
     color:floralwhite;
+    font-size: 30px;
 }
 #foodinfo img{
     width: 350px;
+height: 300px;;
+flex: 2;
 }
 
 #foodinfo{
@@ -52,6 +55,10 @@ h1{
 }
 #carbinfo img{
 width: 350px;
-height: 263px;;
+height: 300px;;
 flex: 2;
+}
+#landmark img{
+    width: 500px;
+    height: 600px;
 }
